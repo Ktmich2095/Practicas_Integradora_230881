@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archify · Mi ruta NEXT 2026</title>
+<style>
+:root{color-scheme:light;--ink:#211b2c;--muted:#625a6e;--accent:#59319b;--line:#e6dfef;--paper:#f7f5fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,sans-serif}button,input{font:inherit}[hidden]{display:none!important}.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.top{background:#140e21;color:white;border-bottom:1px solid #ffffff1d}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px}.brand{display:flex;align-items:center;font-size:25px;font-weight:800;letter-spacing:-.05em}.brand-icon{display:inline-block;width:22px;height:22px;margin:0 12px 0 5px;border:2px solid #c6a4ff;border-radius:6px;transform:rotate(45deg);box-shadow:inset 0 0 0 4px #140e21,inset 0 0 0 8px #8d5be0}.brand-dot{color:#c6a4ff}.course{font-size:13px;color:#e4d9f7}.course span{margin:0 4px;color:#b990f7}
+.hero{overflow:hidden;background:radial-gradient(ellipse at 84% 53%,#4e297c,transparent 56%),linear-gradient(112deg,#1d132d,#241337 74%,#382050);color:white}.hero-wrap{position:relative;padding:67px 0 81px}.hero-content{position:relative;isolation:isolate}.eyebrow{color:#e1cbff;font-weight:750;letter-spacing:.095em;font-size:12px;text-transform:uppercase}.hero h1{font-size:clamp(53px,8vw,100px);line-height:.95;letter-spacing:-.07em;margin:15px 0 18px;max-width:680px}.hero p{margin:0;color:#e9def7;font-size:17px}.profile{display:flex;gap:12px;align-items:center;margin-top:27px;color:white}.profile span{display:block;color:#e4d5f5;font-size:13px}.monogram{display:grid;place-items:center;background:#ffffff16;border:1px solid #dfbfff55;border-radius:12px;width:44px;aspect-ratio:1;font-weight:750;color:#e4cbff;flex:none}
+.hero-art{position:absolute;width:360px;aspect-ratio:1;right:18px;top:18px;isolation:isolate;background:radial-gradient(circle,#af69fa45,transparent 62%)}.orbit{position:absolute;inset:9%;border:1px solid #d8b4ff50;border-radius:30%;transform:rotate(45deg)}.orbit-two{inset:18%;transform:rotate(59deg)}.orbit-three{inset:28%;transform:rotate(72deg);border-color:#dbb8ff86}.art-block,.art-core{position:absolute;inset:34%;border-radius:23%;transform:rotate(45deg);background:linear-gradient(135deg,#dfbeff 0%,#8c4fe3 58%,#462475 100%);box-shadow:0 12px 36px #0e061c65,inset 0 1px 1px #f0ddff}.art-core{inset:43%;background:linear-gradient(135deg,#2a153e,#7546b6);box-shadow:inset 0 2px 6px #170e32}
+main{padding:0 0 42px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative;margin-top:-29px;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 32px #39265110}.stats div{display:flex;align-items:center;gap:14px;padding:15px 23px}.stats div+div{border-left:1px solid var(--line)}.stats strong{font-size:34px;letter-spacing:-.065em;color:var(--accent)}.stats span{font-weight:650;color:var(--muted)}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin:38px 0 23px}.intro h2{margin:0;font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.055em}.intro p{margin:6px 0 0;color:var(--muted)}.tools{display:flex;flex-wrap:wrap;gap:7px}
+button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:8px;padding:9px 12px;cursor:pointer;font-size:13px;font-weight:650}button:hover{background:#f4edff}.primary{color:white;background:var(--accent);border-color:var(--accent)}.primary:hover{background:#49237f}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #a76fe9;outline-offset:2px}
+.program{display:grid;grid-template-columns:192px minmax(0,1fr);gap:30px;align-items:start}.navigation{position:sticky;top:14px;background:white;border:1px solid var(--line);border-radius:14px;padding:15px}.navigation h3{margin:0 0 8px;font-size:14px}.filters{display:grid;gap:3px}.day-filter{text-align:left;border-color:transparent;background:transparent}.day-filter[aria-pressed=true]{color:#4a237e;background:#f0e6ff;border-color:#e9d9ff}
+.day{margin-bottom:24px}.day-header{display:flex;gap:12px;align-items:center;margin:0 0 11px}.calendar{display:grid;place-content:center;text-align:center;width:47px;aspect-ratio:1;border:1px solid #e3d6f5;border-radius:11px;background:#eee4fa;color:#4c2583;font-size:20px;font-weight:800;line-height:1.04}.calendar small{font-size:9px;letter-spacing:.08em;margin-top:2px}.day-header h2{font-size:22px;line-height:1.15;letter-spacing:-.035em;margin:0}.day-count{margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}
+article{position:relative;padding:0 0 9px 19px;border-left:1px solid #dac9ee;margin-left:23px}article:before{content:"";position:absolute;left:-4px;top:39px;background:#8a62bd;width:7px;height:7px;border-radius:50%}
+.activity{border:1px solid var(--line);background:white;border-radius:14px;box-shadow:0 3px 11px #24133505}.activity summary{display:grid;align-items:center;grid-template-columns:53px 54px minmax(0,1fr) 25px;gap:12px;cursor:pointer;padding:13px;list-style:none;border-radius:inherit}.activity summary:hover{background:#faf7fe}.activity summary::-webkit-details-marker{display:none}.time{font-size:13px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}.type{font-size:10px;color:#59328c;font-weight:800;text-transform:uppercase;letter-spacing:.065em}.activity h3{margin:2px 0 4px;line-height:1.24;font-size:17px;letter-spacing:-.018em}.activity summary p{margin:0;color:var(--muted);font-size:12px}.thumbnail{width:54px;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#f1e9fb;color:#59328c;display:grid;place-items:center;font-weight:800}.thumbnail img{width:100%;height:100%;object-fit:cover;object-position:center 28%}.toggle{display:grid;place-items:center;font-weight:600;width:25px;height:25px;border-radius:50%;background:#f4edf9;color:#61399a}.toggle:before{content:"+";line-height:1}.activity[open] .toggle:before{content:"−"}
+.activity-body{border-top:1px solid var(--line);padding:18px;display:grid;grid-template-columns:minmax(120px,155px) minmax(0,1fr);gap:15px}figure{margin:0}.portrait img,.portrait figure span{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:center 25%;border-radius:10px;background:#f3ebfb}.portrait figure span{display:grid;place-items:center;color:var(--muted);font-size:13px}figcaption{font-size:12px;color:var(--muted);margin-top:5px}.notes{display:grid;gap:7px}.note,.evidence{background:#f8f5fc;border-radius:9px;padding:9px 12px}.note h4,.evidence h4{margin:0;color:#52347a;font-size:13px}.note p,.evidence p{margin:3px 0 0;font-size:14px;white-space:pre-wrap}.evidence{grid-column:1/-1}.attachments{display:flex;gap:10px;flex-wrap:wrap}.attachments img{max-width:100%;width:220px;height:auto;max-height:220px;object-fit:contain;margin-top:8px}
+.edit-only{display:block;margin-top:7px;font-size:13px}.edit-only input{max-width:100%;display:block}[contenteditable=true],[contenteditable=plaintext-only]{outline:1px dashed #8e62be;padding:4px;border-radius:4px}.source{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:850px){.hero-art{right:-100px;opacity:.57}.program{grid-template-columns:1fr;gap:15px}.navigation{position:static}.filters{display:flex;flex-wrap:wrap}.stats div{padding:13px 15px;gap:9px}}
+@media(max-width:550px){.wrap{width:calc(100% - 30px)}.hero-wrap{padding:46px 0 65px}.hero-art{right:-185px;opacity:.32}.hero h1{font-size:55px}.course{font-size:11px}.stats div{display:block;padding:10px}.stats strong{display:block;font-size:26px}.stats span{font-size:11px}.day-header h2{font-size:17px}.day-count{font-size:10px}.activity summary{grid-template-columns:39px 40px minmax(0,1fr) 19px;gap:7px;padding:10px 8px}.activity h3{font-size:14px}.thumbnail{width:40px}.toggle{width:19px;height:19px}.time{font-size:11px}article{padding-left:8px;margin-left:9px}.activity-body{grid-template-columns:1fr}.portrait{max-width:150px}.navigation{padding:10px}.filters button{font-size:12px;padding:6px 8px}}
+@media print{body{background:white}.top,.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}.tools,.navigation,.edit-only{display:none!important}.program{display:block}.hero-wrap{padding:18px 0 42px}.hero h1{font-size:42px}.hero-art{display:none}.activity{box-shadow:none}article,.day-header{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand"><span class="brand-icon" aria-hidden="true"></span>Archify<span class="brand-dot">.</span></div><span class="course">Desarrollo Móvil Integral <span>·</span> UTXJ</span></div></header>
+<section class="hero"><div class="wrap hero-wrap"><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="art-block"></div><div class="art-core"></div></div><div class="hero-content">
+<div class="eyebrow">2.º Congreso Internacional NEXT UTXJ 2026</div>
+<h1>Mi ruta de aprendizaje</h1>
+<p>23–27 de noviembre de 2026</p>
+<div class="profile"><div class="monogram" aria-hidden="true">MC</div><div><strong>Michelle Castro Otero</strong><span>Ingeniería en Desarrollo y Gestión de Software · 10.º A</span></div></div>
+</div></div></section>
+<main class="wrap" id="programa">
+<div class="stats" aria-label="Resumen del recorrido"><div><strong>05</strong><span>Días de congreso</span></div><div><strong>21</strong><span>Conferencias</span></div><div><strong>04</strong><span>Talleres</span></div></div>
+<div class="intro"><div><h2>Programa de mi recorrido</h2><p>Abre cada actividad para ver sus notas, fotos y evidencias.</p></div>
+<div class="tools"><button id="edit" class="primary" aria-pressed="false">Editar bitácora</button><button id="download">Guardar HTML</button><button id="print">Imprimir</button></div></div>
+<p id="editing" hidden>Edita los textos directamente en las tarjetas. Usa «Guardar HTML» para conservar los cambios y las imágenes adjuntas en una copia.</p>
+<div class="program"><aside class="navigation"><h3>Filtrar por día</h3><nav class="filters" aria-label="Filtrar por fecha"><button class="day-filter" data-day="all" aria-pressed="true">Todos los días</button><button class="day-filter" data-day="dia-23" aria-pressed="false">Lunes 23</button><button class="day-filter" data-day="dia-24" aria-pressed="false">Martes 24</button><button class="day-filter" data-day="dia-25" aria-pressed="false">Miércoles 25</button><button class="day-filter" data-day="dia-26" aria-pressed="false">Jueves 26</button><button class="day-filter" data-day="dia-27" aria-pressed="false">Viernes 27</button></nav></aside>
+<div class="timeline"><section class="day" id="dia-23"><div class="day-header"><span class="calendar" aria-hidden="true">23<small>NOV</small></span><h2>Lunes 23 de noviembre</h2><span class="day-count">7 actividades</span></div><article id="m01" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">09:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793044099/Dr_Victor_Giovanni_Morales_Trujillo_vhfoat.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>De las Palabras a la Inteligencia Artificial: PLN en Español</h3>
+<p>Dr. Víctor Giovanni Morales Trujillo · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793044099/Dr_Victor_Giovanni_Morales_Trujillo_vhfoat.jpg" alt="Foto de Dr. Víctor Giovanni Morales Trujillo"><figcaption>Dr. Víctor Giovanni Morales Trujillo</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">El contexto del español influye en cómo un sistema interpreta un texto.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Acentos, ambigüedad y expresiones regionales.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Probar un buscador de Archify con diez consultas escritas de distintas formas.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m02" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">10:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793050132/Dra._Yenny_Villuendas-Rey_kmb573.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Innovación digital con Inteligencia Artificial responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa</h3>
+<p>Dra. Yenny Villuendas-Rey · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793050132/Dra._Yenny_Villuendas-Rey_kmb573.jpg" alt="Foto de Dra. Yenny Villuendas-Rey"><figcaption>Dra. Yenny Villuendas-Rey</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Una IA responsable requiere revisar a quién representa y cómo se explican sus resultados.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Sesgos, transparencia y representación en los datos.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Comparar las respuestas de un modelo ante cinco pares de consultas equivalentes.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m03" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">11:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049113/Mtra._Erika_Vilches_Gonza%CC%81lez_ragcjm.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás</h3>
+<p>Mtra. Erika Vilches González · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049113/Mtra._Erika_Vilches_Gonza%CC%81lez_ragcjm.jpg" alt="Foto de Mtra. Erika Vilches González"><figcaption>Mtra. Erika Vilches González</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Los modelos de lenguaje pueden apoyar tareas de desarrollo si se verifica su trabajo.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Diferencia entre una consulta a un LLM y un agente que usa herramientas.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Usar un LLM para proponer casos de prueba y comprobarlos manualmente.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m04" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">13:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795129074/MGTI_Ricardo_Luis_Ignacio_S%C3%A1nchez_kpr6oe.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Hackeando Mentes: La ingeniería Social y su impacto en México</h3>
+<p>MGTI. Ricardo Luis Ignacio Sánchez · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795129074/MGTI_Ricardo_Luis_Ignacio_S%C3%A1nchez_kpr6oe.jpg" alt="Foto de MGTI. Ricardo Luis Ignacio Sánchez"><figcaption>MGTI. Ricardo Luis Ignacio Sánchez</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Las decisiones de las personas también forman parte de la seguridad de un sistema.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Señales de suplantación, urgencia y verificación por un segundo canal.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Crear una lista de verificación para reconocer solicitudes sospechosas.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m06" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">15:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793045746/Ing._Irving_Jahir_Ramirez_Flores_bhreew.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>IA en entornos de desarrollo reales</h3>
+<p>I.S.C. Irving Jahir Ramírez Flores · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793045746/Ing._Irving_Jahir_Ramirez_Flores_bhreew.png" alt="Foto de I.S.C. Irving Jahir Ramírez Flores"><figcaption>I.S.C. Irving Jahir Ramírez Flores</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Integrar IA en una aplicación implica revisar su comportamiento dentro del flujo de trabajo real.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Validación de resultados, revisión de código y pruebas de integración.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Evaluar una sugerencia de código con tres casos normales y dos casos límite.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m07" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">16:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049418/Mtro._Alexander_Agudelo_Cardenas_j8uxav.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration</h3>
+<p>Mtro. Alexander Agudelo Cardenas · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049418/Mtro._Alexander_Agudelo_Cardenas_j8uxav.png" alt="Foto de Mtro. Alexander Agudelo Cardenas"><figcaption>Mtro. Alexander Agudelo Cardenas</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Combinar instrucciones en lenguaje natural con demostraciones permite representar una tarea desde dos perspectivas.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Comandos, demostraciones y navegación de robots móviles.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Dibujar un diagrama desde la instrucción del usuario hasta la acción del robot.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="m08" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">17:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049722/Dra_Lesly_Katherin_Herrera_Riveros_tcnvoz.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Análisis de datos para la toma de decisiones estratégicas</h3>
+<p>Dra. Lesly Katherin Herrera Riveros · Virtual</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793049722/Dra_Lesly_Katherin_Herrera_Riveros_tcnvoz.png" alt="Foto de Dra. Lesly Katherin Herrera Riveros"><figcaption>Dra. Lesly Katherin Herrera Riveros</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">El análisis aporta valor cuando una métrica responde a una pregunta concreta.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Calidad de los datos, indicadores y visualización.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Definir y graficar tres indicadores para un tablero de Archify con datos de ejemplo.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article></section><section class="day" id="dia-24"><div class="day-header"><span class="calendar" aria-hidden="true">24<small>NOV</small></span><h2>Martes 24 de noviembre</h2><span class="day-count">2 actividades</span></div><article id="t01" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">09:30</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1791215280/p52_aflwzl.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Qué nadie robe tu sonrisa</h3>
+<p>Francisco Xavier Callejas Ramírez (Paco de las empanadas) · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1791215280/p52_aflwzl.jpg" alt="Foto de Francisco Xavier Callejas Ramírez (Paco de las empanadas)"><figcaption>Francisco Xavier Callejas Ramírez (Paco de las empanadas)</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">La forma de comunicar una idea influye en cómo las personas reciben el mensaje.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Claridad, expresión oral y conexión con el público.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Grabar una presentación de Archify de un minuto y revisar si su propósito queda claro.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="t10" data-kind="Taller">
+<details class="activity">
+<summary><span class="time">13:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795673839/ITIC_Noe_Aguilar_Farias_-_Innovattia_lxupst.png" alt=""></div><div><span class="type">Taller</span><h3>Error 500: tic, tac, $$</h3>
+<p>Ing. Noé Aguilar Farias · Laboratorio de Cómputo 3</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795673839/ITIC_Noe_Aguilar_Farias_-_Innovattia_lxupst.png" alt="Foto de Ing. Noé Aguilar Farias"><figcaption>Ing. Noé Aguilar Farias</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Un fallo de software puede afectar el tiempo de respuesta y tener costos operativos.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Errores 500, diagnóstico y efectos para el usuario.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Simular un error 500 en una práctica y documentar la respuesta de la interfaz.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article></section><section class="day" id="dia-25"><div class="day-header"><span class="calendar" aria-hidden="true">25<small>NOV</small></span><h2>Miércoles 25 de noviembre</h2><span class="day-count">6 actividades</span></div><article id="w01" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">09:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793057144/Dr._Juan_Carlos_Gonz%C3%A1lez_Islas_1_qaucdr.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales</h3>
+<p>Dr. Juan Carlos González Islas · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793057144/Dr._Juan_Carlos_Gonz%C3%A1lez_Islas_1_qaucdr.png" alt="Foto de Dr. Juan Carlos González Islas"><figcaption>Dr. Juan Carlos González Islas</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Medir la marcha conecta la captura de movimiento con la interpretación de patrones.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Datos de movimiento, ambientes virtuales y evaluación del análisis.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Diagramar un flujo de captura, procesamiento y visualización de datos de movimiento.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="w02" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">09:50</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793057488/Dr._F%C3%A9lix_Agust%C3%ADn_Castro_Espinoza_hswb6k.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Estado Actual de la Inteligencia Artificial</h3>
+<p>Dr. Felix Agustín Castro Espinoza · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793057488/Dr._F%C3%A9lix_Agust%C3%ADn_Castro_Espinoza_hswb6k.jpg" alt="Foto de Dr. Felix Agustín Castro Espinoza"><figcaption>Dr. Felix Agustín Castro Espinoza</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">La elección de una herramienta de IA depende de la tarea y de cómo se pueda evaluar.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Tipos de modelos, aplicaciones y límites de las respuestas generadas.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Comparar dos herramientas en una misma tarea con criterios de utilidad, precisión y tiempo.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="w03" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">10:40</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793295763/Ing._Sergio_Cruz_Molina_1_kjtwq1.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial</h3>
+<p>Ing. Sergio Cruz Molina · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793295763/Ing._Sergio_Cruz_Molina_1_kjtwq1.jpg" alt="Foto de Ing. Sergio Cruz Molina"><figcaption>Ing. Sergio Cruz Molina</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">La seguridad requiere proteger los datos durante todo el ciclo del software.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Acceso, privacidad y riesgos al usar IA con información sensible.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Revisar qué datos guarda Archify y documentar quién necesita acceder a cada uno.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="w04" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">12:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793998798/Dra._Abril_Valeria_Uriarte_Arcia_zyd5y4.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Machine Learning: aplicaciones en la salud</h3>
+<p>Dra. Abril Valeria Uriarte Arcia · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793998798/Dra._Abril_Valeria_Uriarte_Arcia_zyd5y4.jpg" alt="Foto de Dra. Abril Valeria Uriarte Arcia"><figcaption>Dra. Abril Valeria Uriarte Arcia</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Evaluar un modelo de salud implica entender el impacto de cada tipo de error.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Clasificación, sensibilidad y falsos negativos.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Practicar con datos simulados y explicar una matriz de confusión en una página.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="w05" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">12:50</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793421604/Dr._Antonio_Alarc%C3%B3n_Paredes_uejicr.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>La transición hacia el diagnóstico Médico Aumentado por IA</h3>
+<p>Dr. Antonio Alarcón Paredes · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793421604/Dr._Antonio_Alarc%C3%B3n_Paredes_uejicr.jpg" alt="Foto de Dr. Antonio Alarcón Paredes"><figcaption>Dr. Antonio Alarcón Paredes</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">En el diagnóstico asistido por IA importa que el resultado pueda revisarse en su contexto.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Validación clínica, incertidumbre y supervisión profesional.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Identificar tres datos que harían más fácil revisar la salida de un modelo.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="w06" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">13:40</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793996745/Dr._El%C3%ADas_Jes%C3%BAs_Ventura_Molina_xofsjv.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva</h3>
+<p>Dr. Elías Jesús Ventura Molina · Centro Cultural Xicotepec</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793996745/Dr._El%C3%ADas_Jes%C3%BAs_Ventura_Molina_xofsjv.jpg" alt="Foto de Dr. Elías Jesús Ventura Molina"><figcaption>Dr. Elías Jesús Ventura Molina</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">El análisis de señales del sueño puede ayudar a identificar patrones que merecen revisión.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Series temporales, calidad de las señales y detección de eventos.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Practicar la visualización de una señal simulada y marcar intervalos de interés.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article></section><section class="day" id="dia-26"><div class="day-header"><span class="calendar" aria-hidden="true">26<small>NOV</small></span><h2>Jueves 26 de noviembre</h2><span class="day-count">3 actividades</span></div><article id="j04" data-kind="Taller">
+<details class="activity">
+<summary><span class="time">11:00</span><div class="thumbnail" aria-hidden="true"><span>DJ</span></div><div><span class="type">Taller</span><h3>De los Datos a la Predicción: Construcción de Modelos de Machine Learning con Scikit-Learn I</h3>
+<p>D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto · Laboratorio de Cómputo 3 · TI</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><span>Foto pendiente</span><figcaption>D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Preparar los datos y separar la evaluación ayuda a medir si un modelo generaliza.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Variables de entrada, preprocesamiento y conjuntos de entrenamiento y prueba.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Crear un cuaderno de Scikit-Learn con una división reproducible de los datos.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="j09" data-kind="Taller">
+<details class="activity">
+<summary><span class="time">14:00</span><div class="thumbnail" aria-hidden="true"><span>IR</span></div><div><span class="type">Taller</span><h3>Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids</h3>
+<p>Ing. René Jesús Nochebuena Guerrero · Laboratorio de Cómputo 1 · TI</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><span>Foto pendiente</span><figcaption>Ing. René Jesús Nochebuena Guerrero</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Las pruebas automatizadas ayudan a detectar regresiones y la observabilidad aporta contexto para investigarlas.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Flujos de usuario, evidencias de fallos y pruebas de extremo a extremo con Órbita Kids.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Adaptar a Archify una prueba de flujo completo y guardar el reporte de ejecución.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="j06" data-kind="Taller">
+<details class="activity">
+<summary><span class="time">14:00</span><div class="thumbnail" aria-hidden="true"><span>DJ</span></div><div><span class="type">Taller</span><h3>De los Datos a la Predicción: Construcción de Modelos de Machine Learning con Scikit-Learn II</h3>
+<p>D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto · Laboratorio de Cómputo 3 · TI</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><span>Foto pendiente</span><figcaption>D.C.C. Jorge Alberto Pacheco Senard · D.C.C. Ariadna Claudia Moreno Román · Dr. Oscar Camacho Nieto</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Comparar modelos requiere usar las mismas condiciones de evaluación y una métrica pertinente.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Modelos de referencia, métricas y análisis de errores.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Comparar dos clasificadores en el mismo conjunto de prueba y registrar sus resultados.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article></section><section class="day" id="dia-27"><div class="day-header"><span class="calendar" aria-hidden="true">27<small>NOV</small></span><h2>Viernes 27 de noviembre</h2><span class="day-count">7 actividades</span></div><article id="v01" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">09:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795285940/Duilio_Carrillo_3_ps1w8l.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>EL FRENÓN</h3>
+<p>Duilio Jared Carrillo González · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1795285940/Duilio_Carrillo_3_ps1w8l.jpg" alt="Foto de Duilio Jared Carrillo González"><figcaption>Duilio Jared Carrillo González</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">La constancia se puede trabajar con objetivos pequeños y revisiones periódicas.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Disciplina, manejo de la presión y seguimiento del avance.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Organizar un objetivo académico en cuatro pasos y registrar el progreso semanal.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v04" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">10:30</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793058318/Lic._Ra%C3%BAl_Eduardo_Gonzalez_Argote_b9sc4b.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>IA- ¿tú sabes?</h3>
+<p>L.S.C.A. Raúl Eduardo Gonzalez Argote · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793058318/Lic._Ra%C3%BAl_Eduardo_Gonzalez_Argote_b9sc4b.png" alt="Foto de L.S.C.A. Raúl Eduardo Gonzalez Argote"><figcaption>L.S.C.A. Raúl Eduardo Gonzalez Argote</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Usar IA con criterio implica verificar respuestas antes de incorporarlas a un trabajo.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Calidad de las instrucciones, revisión de fuentes y límites de la herramienta.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Comprobar contra documentación técnica tres respuestas generadas para Archify.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v05" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">11:10</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793135385/Ing.Fernando_Aguilar_zkn5fi.jpg" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA</h3>
+<p>Ing. Fernando Alberto Aguilar Cano · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793135385/Ing.Fernando_Aguilar_zkn5fi.jpg" alt="Foto de Ing. Fernando Alberto Aguilar Cano"><figcaption>Ing. Fernando Alberto Aguilar Cano</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Un copiloto puede ayudar a aprender si la persona explica y prueba el código sugerido.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Algoritmos, retroalimentación y uso de IA en el aula.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Pedir dos soluciones para un ejercicio y explicar sus diferencias con mis propias palabras.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v06" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">12:45</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793899512/Ing._Rodolfo_J._Cuevas_Cabrera_djiofs.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>¿De qué escuela vienes?</h3>
+<p>I.T.I.C. Rodolfo J. Cuevas Cabrera · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793899512/Ing._Rodolfo_J._Cuevas_Cabrera_djiofs.png" alt="Foto de I.T.I.C. Rodolfo J. Cuevas Cabrera"><figcaption>I.T.I.C. Rodolfo J. Cuevas Cabrera</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Un proyecto concreto me permite comunicar lo que sé hacer durante mi formación.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Presentación de proyectos, habilidades demostrables y trayectoria académica.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Preparar una explicación breve de Archify para mi portafolio.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v07" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">13:30</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793994799/ISC_Uriel_Leal_Romero_-_Innovattia_tr9bji.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Del Código al Dato: Construyendo la Tecnología del Futuro</h3>
+<p>Ing. Uriel Arturo Leal Romero · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1793994799/ISC_Uriel_Leal_Romero_-_Innovattia_tr9bji.png" alt="Foto de Ing. Uriel Arturo Leal Romero"><figcaption>Ing. Uriel Arturo Leal Romero</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">El valor de una aplicación también depende de cómo valida y organiza los datos que recibe.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Modelado, consistencia y uso de datos desde el código.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Revisar un flujo de Archify y documentar dónde se captura, valida y consulta cada dato.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v08" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">14:15</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1794860261/ITIC_Edith_Calva_Pacheco_-_Innovattia_kcuxge.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Más Allá del Producto: Personas, Procesos e Innovación</h3>
+<p>I.T.I.C. Edith Calva Pacheco · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1794860261/ITIC_Edith_Calva_Pacheco_-_Innovattia_kcuxge.png" alt="Foto de I.T.I.C. Edith Calva Pacheco"><figcaption>I.T.I.C. Edith Calva Pacheco</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Entender a las personas y sus procesos permite decidir qué mejoras necesita un producto.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Necesidades de usuarios, flujo de trabajo y validación de mejoras.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Pedir a dos personas que prueben una tarea de Archify y registrar una mejora concreta.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article><article id="v09" data-kind="Conferencia magistral">
+<details class="activity">
+<summary><span class="time">15:00</span><div class="thumbnail" aria-hidden="true"><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1794860427/MBA_Perla_Salcedo_Sanchez_-_Innovattia_rga9k4.png" alt=""></div><div><span class="type">Conferencia magistral</span><h3>Ecosistemas Digitales</h3>
+<p>M.B.A. Perla Salcedo Sánchez · Cancha techada de la UTXJ</p></div><span class="toggle" aria-hidden="true"></span></summary>
+<div class="activity-body">
+  <div class="portrait"><figure><img loading="lazy" referrerpolicy="no-referrer" src="https://res.cloudinary.com/ueqhik43/image/upload/1794860427/MBA_Perla_Salcedo_Sanchez_-_Innovattia_rga9k4.png" alt="Foto de M.B.A. Perla Salcedo Sánchez"><figcaption>M.B.A. Perla Salcedo Sánchez</figcaption></figure>
+  <label class="edit-only" hidden>Cambiar foto <input class="photo-input" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+  <div class="notes"><div class="note"><h4>Conclusión</h4><p class="note-text">Un producto digital forma parte de un conjunto de servicios, datos y personas conectados.</p></div><div class="note"><h4>Puntos de interés</h4><p class="note-text">Integración de sistemas, intercambio de datos y dependencias.</p></div><div class="note"><h4>Meta personal</h4><p class="note-text">Diagramar Archify con sus usuarios, interfaces y servicios externos.</p></div></div>
+  <div class="evidence"><h4>Evidencias</h4><p class="empty">Evidencia personal pendiente de adjuntar.</p>
+    <div class="attachments"></div><label class="edit-only" hidden>Adjuntar fotos o capturas <input class="evidence-input" type="file" multiple accept="image/png,image/jpeg,image/webp,image/avif"></label></div>
+</div></details></article></section></div></div>
+<footer class="source">Itinerario y fotos disponibles del boleto del Congreso NEXT UTXJ 2026. Notas propuestas para revisión personal. Los horarios de inicio corresponden al boleto.</footer>
+</main>
+<script>
+const edit = document.querySelector('#edit');
+const notes = document.querySelectorAll('.note-text');
+const editorFields = document.querySelectorAll('.edit-only');
+
+function setEditing(active) {
+  edit.setAttribute('aria-pressed', String(active));
+  edit.textContent = active ? 'Terminar edición' : 'Editar bitácora';
+  document.querySelector('#editing').hidden = !active;
+  notes.forEach(note => { note.contentEditable = active ? 'plaintext-only' : 'false'; });
+  editorFields.forEach(field => { field.hidden = !active; });
+}
+
+edit.addEventListener('click', () => setEditing(edit.getAttribute('aria-pressed') === 'false'));
+const filters = document.querySelectorAll('.day-filter');
+const days = document.querySelectorAll('.day');
+filters.forEach(filter => filter.addEventListener('click', () => {
+  filters.forEach(item => item.setAttribute('aria-pressed', String(item === filter)));
+  days.forEach(day => { day.hidden = filter.dataset.day !== 'all' && filter.dataset.day !== day.id; });
+}));
+
+function loadImage(file, use) {
+  if (!file || !['image/jpeg','image/png','image/webp','image/avif'].includes(file.type)) return;
+  const reader = new FileReader();
+  reader.addEventListener('load', () => use(reader.result));
+  reader.readAsDataURL(file);
+}
+
+document.querySelectorAll('.photo-input').forEach(input => input.addEventListener('change', () => {
+  loadImage(input.files[0], source => {
+    const figure = input.closest('.portrait').querySelector('figure');
+    const image = new Image();
+    image.src = source;
+    image.alt = 'Foto de ' + figure.querySelector('figcaption').textContent;
+    figure.firstElementChild.replaceWith(image);
+    const thumbnail = image.cloneNode();
+    thumbnail.alt = '';
+    input.closest('article').querySelector('.thumbnail').replaceChildren(thumbnail);
+  });
+  input.value = '';
+}));
+
+document.querySelectorAll('.evidence-input').forEach(input => input.addEventListener('change', () => {
+  for (const file of input.files) loadImage(file, source => {
+    const evidence = input.closest('.evidence');
+    const image = new Image();
+    image.src = source;
+    image.alt = file.name;
+    evidence.querySelector('.attachments').append(image);
+    evidence.querySelector('.empty').hidden = true;
+  });
+  input.value = '';
+}));
+
+document.querySelector('#download').addEventListener('click', () => {
+  const copy = document.documentElement.cloneNode(true);
+  copy.querySelectorAll('.day').forEach(day => { day.hidden = false; });
+  copy.querySelectorAll('.activity').forEach(detail => { detail.open = false; });
+  copy.querySelectorAll('.day-filter').forEach(filter => filter.setAttribute('aria-pressed', String(filter.dataset.day === 'all')));
+  copy.querySelectorAll('[contenteditable]').forEach(note => note.removeAttribute('contenteditable'));
+  copy.querySelectorAll('.edit-only, #editing').forEach(field => { field.hidden = true; });
+  copy.querySelector('#edit').textContent = 'Editar bitácora';
+  copy.querySelector('#edit').setAttribute('aria-pressed', 'false');
+  const url = URL.createObjectURL(new Blob(['<!doctype html>\n', copy.outerHTML], {type:'text/html;charset=utf-8'}));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'Archify_NEXT_2026_Portafolio.html';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+document.querySelector('#print').addEventListener('click', () => {
+  const activities = [...document.querySelectorAll('.activity')];
+  const closed = activities.filter(activity => !activity.open);
+  closed.forEach(activity => { activity.open = true; });
+  window.addEventListener('afterprint', () => closed.forEach(activity => { activity.open = false; }), {once:true});
+  window.print();
+});
+</script>
+</body></html>
